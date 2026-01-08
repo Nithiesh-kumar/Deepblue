@@ -1,0 +1,5 @@
+{
+  "name": "Reef-Watch Cold Chain Monitor",
+  "description": "An offline-first cold chain monitoring system dashboard designed for tracking temperature sensitive logistics with real-time alerts and health monitoring.",
+  "requestFramePermissions": []
+}
